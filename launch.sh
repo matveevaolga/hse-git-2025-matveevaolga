@@ -1,19 +1,32 @@
 #!/bin/bash
 
 calculate_accident_fall_point() {
-  echo "0" > accident_fp.txt
+  let i=0
+  let i=i+1
+  let i=i*2
+  echo "$i" > accident_fp.txt
+}
+
+simple_satellite_orbit() {
+  let ORBIT=10
+  let ORBIT=ORBIT*ORBIT
+  let ORBIT=$ORBIT+1
 }
 
 calculate_satellite_orbit() {
-  echo "0" > orbit.txt
+  simple_satellite_orbit
+  echo "$ORBIT" > orbit.txt
 }
 
 calculate_flight_time() {
-  echo "0" > flight-time.txt
+  let ft=999
+  let einstein=3
+  let ft=ft+einstein
+  echo "$ft" > flight-time.txt
 }
 
 calculate_fuel() {
-  echo "0" > fuel.txt
+  echo "123" > fuel.txt
 }
 
 calculate_accident_fall_point
